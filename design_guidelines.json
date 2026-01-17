@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "name": "E1",
+    "archetype": "The Performance Pro",
+    "vibe": "High-Voltage Athleticism",
+    "core_philosophy": "Fusion over Imitation. Dark Mode Default. Neon Accents."
+  },
+  "typography": {
+    "primary_font": "Barlow Condensed",
+    "secondary_font": "Manrope",
+    "import_statement": "@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap');",
+    "usage": {
+      "headings": "font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: -0.02em; text-transform: uppercase;",
+      "body": "font-family: 'Manrope', sans-serif; font-weight: 400; line-height: 1.6;",
+      "ui_elements": "font-family: 'Manrope', sans-serif; font-weight: 500; letter-spacing: 0.02em;"
+    }
+  },
+  "colors": {
+    "mode": "dark",
+    "palette": {
+      "background": "#09090B",
+      "surface": "#18181B",
+      "surface_highlight": "#27272A",
+      "border": "#27272A",
+      "primary": "#CCFF00",
+      "primary_foreground": "#000000",
+      "secondary": "#3B82F6",
+      "secondary_foreground": "#FFFFFF",
+      "text_main": "#FAFAFA",
+      "text_muted": "#A1A1AA",
+      "accent_error": "#FF3B30",
+      "accent_success": "#CCFF00"
+    },
+    "tailwind_overrides": {
+      "--background": "240 10% 3.9%",
+      "--foreground": "0 0% 98%",
+      "--card": "240 10% 3.9%",
+      "--card-foreground": "0 0% 98%",
+      "--popover": "240 10% 3.9%",
+      "--popover-foreground": "0 0% 98%",
+      "--primary": "72 100% 50%",
+      "--primary-foreground": "0 0% 0%",
+      "--secondary": "217 91% 60%",
+      "--secondary-foreground": "0 0% 100%",
+      "--muted": "240 3.7% 15.9%",
+      "--muted-foreground": "240 5% 64.9%",
+      "--accent": "240 3.7% 15.9%",
+      "--accent-foreground": "0 0% 98%",
+      "--destructive": "0 62.8% 30.6%",
+      "--destructive-foreground": "0 0% 98%",
+      "--border": "240 3.7% 15.9%",
+      "--input": "240 3.7% 15.9%",
+      "--ring": "72 100% 50%"
+    }
+  },
+  "visual_enhancers": {
+    "borders": "1px solid #27272A",
+    "radius": "rounded-md",
+    "shadows": "none",
+    "textures": "Use a subtle noise overlay on the main background to avoid 'flatness'. CSS: background-image: url('data:image/svg+xml,...') (use a standard noise svg pattern)",
+    "gradients": "Avoid full screen gradients. Use subtle 'glow' spots behind key elements using blur-3xl and opacity-20."
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "Bento Grid",
+      "structure": "Sidebar (fixed left, w-64) + Header (sticky top) + Main Content (p-8, grid-cols-12)",
+      "gap": "gap-6"
+    },
+    "landing_page": {
+      "type": "Asymmetrical Scroll",
+      "hero": "Kinetic Typography (Big, Bold, Moving) + Full height image on right or background video",
+      "features": "Zig-zag layout with large images and 'sticky' text descriptions"
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Sharp or slightly rounded (rounded-md). High contrast. Primary button: Neon Lime background, Black text, font-bold, uppercase.",
+      "hover": "translate-y-[-2px] shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)] transition-all"
+    },
+    "cards": {
+      "style": "Flat dark surface (bg-zinc-900), 1px border (border-zinc-800).",
+      "hover": "border-primary/50 transition-colors duration-300"
+    },
+    "charts": {
+      "library": "Recharts (via Shadcn Charts)",
+      "style": "Minimalist. Hide grid lines. Use Neon Lime (#CCFF00) for the main data line/bar. Tooltips must be dark with white text."
+    },
+    "inputs": {
+      "style": "bg-zinc-950 border-zinc-800 focus:border-primary focus:ring-1 focus:ring-primary rounded-md h-12"
+    }
+  },
+  "image_assets": {
+    "hero_bg": "https://images.unsplash.com/photo-1739430548323-d3a55a714052?q=80&w=2000&auto=format&fit=crop",
+    "workout_generic": "https://images.unsplash.com/photo-1666979289446-6e9ebb257091?q=80&w=800&auto=format&fit=crop",
+    "nutrition_bowl": "https://images.unsplash.com/photo-1647545401834-39096eb7e4ad?q=80&w=800&auto=format&fit=crop",
+    "trainer_portrait": "https://images.unsplash.com/photo-1750698544885-d132f9745954?q=80&w=800&auto=format&fit=crop",
+    "logo_placeholder": "Use text 'GYM.AI' in Barlow Condensed Bold, Neon Lime color."
+  },
+  "motion": {
+    "page_transition": "Opacity fade + slight y-axis slide (10px). Duration 0.3s.",
+    "hover_effects": "Snappy (0.2s ease-out).",
+    "list_items": "Staggered entrance (0.05s delay per item)."
+  },
+  "accessibility": {
+    "contrast": "Ensure Neon Lime text is ONLY used on very dark backgrounds. For light backgrounds, use black text.",
+    "focus_states": "Visible ring-2 ring-primary ring-offset-2 ring-offset-background."
+  },
+  "instructions_to_main_agent": [
+    "DO NOT ASK QUESTIONS. Execute this design system exactly.",
+    "Use the provided Tailwind overrides in your global CSS.",
+    "Install 'lucide-react' for icons.",
+    "Install 'recharts' for charts.",
+    "Install 'framer-motion' for animations.",
+    "Use 'Barlow Condensed' for all headings (h1-h6).",
+    "Use 'Manrope' for all body text.",
+    "The 'Primary' color is Neon Lime (#CCFF00). Use it for CTAs and active states.",
+    "The 'Background' is Deep Obsidian (#09090B). Never use pure black.",
+    "For the Dashboard, build a Sidebar Layout.",
+    "For the Landing Page, use the 'Hero BG' image provided.",
+    "Ensure all interactive elements have 'data-testid' attributes."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop' - no generic gradients, no centered text blocks without purpose.",
+    "Use 2-3x more padding than you think is necessary.",
+    "Dark mode is the DEFAULT and ONLY mode for this MVP.",
+    "Glassmorphism should be subtle (low opacity, high blur) and used sparingly (e.g., sticky headers)."
+  ]
+}
