@@ -162,13 +162,9 @@ class GymTrainerAPITester:
 
     def test_calorie_calculator(self):
         """Test calorie calculator"""
-        calc_data = {
-            "weight": 70,
-            "duration": 30,
-            "exercise_type": "running"
-        }
-        
-        return self.run_test("Calorie Calculator", "POST", "calculator/calories", 200, calc_data)[0]
+        # The API expects query parameters, not JSON body
+        endpoint = "calculator/calories?weight=70&duration=30&exercise_type=running"
+        return self.run_test("Calorie Calculator", "POST", endpoint, 200)[0]
 
     def test_ai_chat(self):
         """Test AI chat functionality"""
